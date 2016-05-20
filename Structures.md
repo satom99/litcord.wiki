@@ -76,3 +76,10 @@ Represents a Discord message.
 ###### Attributes
 - `author` an `User` structure representing message's author.
 - `channel` a `Channel` structure representing message's origin channel.
+
+#### `Invite(parent)`
+Represents a Discord guild/channel invite.
+
+###### Methods
+- `acept()` accepts the invite.
+- `delete()` deletes the invite.
