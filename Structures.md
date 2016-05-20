@@ -78,6 +78,15 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 - `isVoice` a bool set to true in case it is a voice channel.
 - `permission_overwrites` a `Cache` object containing `Overwrite` objects.
 
+##### `Overwrite(channel)`
+Represents a Discord channel permission overwrite.
+
+###### Methods
+- `delete()` deletes the overwrite.
+
+###### Attributes
+- `permissions` a `Permissions` object.
+
 ##### `Message(channel)`
 Represents a Discord message.
 
@@ -89,15 +98,6 @@ Represents a Discord message.
 ###### Attributes
 - `author` an `User` structure representing message's author.
 - `channel` a `Channel` structure representing message's origin channel.
-
-##### `Overwrite(channel)`
-Represents a Discord channel permission overwrite.
-
-###### Methods
-- `delete()` deletes the overwrite.
-
-###### Attributes
-- `permissions` a `Permissions` object.
 
 
 #### `Permissions(parent)`
