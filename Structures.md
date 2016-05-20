@@ -90,7 +90,7 @@ Represents a Discord message.
 - `author` an `User` structure representing message's author.
 - `channel` a `Channel` structure representing message's origin channel.
 
-#### `Overwrite(channel)`
+##### `Overwrite(channel)`
 Represents a Discord channel permission overwrite.
 
 ###### Methods
