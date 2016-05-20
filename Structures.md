@@ -90,6 +90,24 @@ Represents a Discord message.
 - `author` an `User` structure representing message's author.
 - `channel` a `Channel` structure representing message's origin channel.
 
+#### `Overwrite(channel)`
+Represents a Discord channel permission overwrite.
+
+###### Methods
+- `delete()` deletes the overwrite.
+
+###### Attributes
+- `permissions` a `Permissions` object.
+
+
+#### `Permissions(parent)`
+A management class for permissions. parent should always be an `Overwrite` or a `Role` object.
+
+###### Methods
+- `has(name)` returns a bool representing whether input permission is added.
+- `add(name)` adds a permission from [valid permissions](https://github.com/satom99/litcord/blob/master/litcord/constants/permissions.lua).
+- `remove(name)` removes a permission from valid permissions.
+
 #### `Invite(parent)`
 Represents a Discord guild/channel invite.
 
