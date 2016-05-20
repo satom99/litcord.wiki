@@ -28,7 +28,7 @@ A storage class with various object-management functions. `discriminator` is opt
 - `discriminator` string defining what key is used for discrimination.
 
 #### `rest(client)`
-A REST api management class. `parent` should always be a `Client` object. Requests always include an Authorization header containing socket's `token`.
+A REST api management class. `parent` should always be a `Client` object. Requests always include an Authorization header containing socket's `token`. These also are sent again in case of [429](https://discordapp.com/developers/docs/topics/response-codes#responseerror-codes) or [502](https://discordapp.com/developers/docs/topics/response-codes#responseerror-codes) errors, always respecting given delay.
 
 ###### Methods
 - `request({...})` performs a request based on given configuration attributes, requires an object.
