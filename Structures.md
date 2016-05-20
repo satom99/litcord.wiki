@@ -18,10 +18,12 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 - `delete()` permanently deletes this guild from Discord. Note this is not reversible.
 - `unbanUser(user)` requires either an user ID or an `User` structure.
 - `getInvites()` returns a `Cache` object containing `Invite` structures.
-- `createChannel({...})` requires a table containing [these](https://discordapp.com/developers/docs/resources/guild#create-guild-channel) parametters.
+- `getBans()` returns a `Cache` object containing banned users as `User` structures.
+- `createRole({...})` creates a new guild role and returns a `Role` structure, calls role's `edit` method with given object.
+- `createChannel({...})` requires an object containing [these](https://discordapp.com/developers/docs/resources/guild#create-guild-channel) parametters.
 - `createTextChannel(name)` creates a text channel.
 - `createVoiceChannel(name[, bitrate])` creates a voice channel. `bitrate` defaults to 96000.
-- `modify({...})` requires a table with any [parameter](https://discordapp.com/developers/docs/resources/guild#modify-guild) to modify.
+- `modify({...})` requires an object with any [parameter](https://discordapp.com/developers/docs/resources/guild#modify-guild) to modify.
 - `setOwner(owner)` alias of `modify`, requires either an user ID or an `User` structure.
 - `setName(name)` alias of `modify`, sets guild's name to `name`.
 - `setRegion(region)` alias of `modify`, sets guild's voice region to `region`.
@@ -32,7 +34,7 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 
 ###### Attributes
 - `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
-- `bans` a `Cache` object containing banned users as `User` structures.
+- `bans` a `Cache` object containing banned users as `User` structures. Usage of `getBans` is advised as it retrieves bans in case these are not cached.
 - `roles` a `Cache` object containing `Role` structures.
 - `members` a `Cache` object containing `User` structures.
 - `channels` a `Cache` object containing `Channel` structures.
@@ -42,6 +44,16 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 
 ##### `Role(server)`
 Represents a guild role.
+###### Methods
+- `edit({...})` requires an object containing attributes to change.
+- `name` a string representing desired new name `or setName(name)`.
+- `position` an int representing desired new display position `or setPosition(position)`.
+- `color` an int representing desired rgb color `or setColor(color)`.
+- `hoist` a bool representing whether `should this role be displayed separately in the sidebar` `or setHoist(hoist)`.
+
+###### Attributes
+- `permissions` a `Permissions` object.
+
 
 ##### `ServerMember(server)`
 Represents a guild member.
@@ -64,6 +76,7 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 - `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
 - `history` a `Cache` object of sent messages as `Message` structures.
 - `isVoice` a bool set to true in case it is a voice channel.
+- `permission_overwrites` a `Cache` object containing `Overwrite` objects.
 
 ##### `Message(channel)`
 Represents a Discord message.
