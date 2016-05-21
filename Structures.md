@@ -49,7 +49,7 @@ Represents a guild role.
 - `name` a string representing desired new name `or setName(name)`.
 - `position` an int representing desired new display position `or setPosition(position)`.
 - `color` an int representing desired rgb color `or setColor(color)`.
-- `hoist` a bool representing whether `should this role be displayed separately in the sidebar` `or setHoist(hoist)`.
+- `hoist` a bool representing whether _should this role be displayed separately in the sidebar_ `or setHoist(hoist)`.
 
 ###### Attributes
 - `permissions` a `Permissions` object.
@@ -71,7 +71,7 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 ###### Methods
 - `sendMessage(content[, options])` sends a message and returns a `Message` structure.
 - `getInvites()` equivalent to server's but channel-level.
-- `createInvite({...})` accepts an object with any [valid parameter](https://discordapp.com/developers/docs/resources/channel#create-channel-invite) set, returns an `Invite` structure.
+- `createInvite([{...}])` optionally accepts an object with any [valid parameter](https://discordapp.com/developers/docs/resources/channel#create-channel-invite) set, returns an `Invite` structure.
 
 ###### Attributes
 - `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
