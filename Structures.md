@@ -71,6 +71,7 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 ###### Methods
 - `sendMessage(content[, options])` sends a message and returns a `Message` structure.
 - `getInvites()` equivalent to server's but channel-level.
+- `createInvite({...})` accepts an object with any [valid parameter](https://discordapp.com/developers/docs/resources/channel#create-channel-invite) set, returns an `Invite` structure.
 
 ###### Attributes
 - `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
