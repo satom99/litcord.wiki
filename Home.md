@@ -9,3 +9,6 @@ Welcome to litcord's wiki, here you will find documentation on how you can use t
 
 ###### Library
 Once you have installed Luvit, you can download the library with `lit install satom99/litcord`.
+
+###### Usage
+Once you have installed both Luvit and the library, you may either try [examples](https://github.com/satom99/litcord/tree/master/examples) out or directly follow its documentation.
