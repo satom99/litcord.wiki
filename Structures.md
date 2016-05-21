@@ -99,6 +99,7 @@ Represents a Discord message.
 ###### Attributes
 - `author` an `User` structure representing message's author.
 - `channel` a `Channel` structure representing message's origin channel.
+- `mentions` an array containing mentioned users as `User` structures.
 
 
 #### `Permissions(parent)`
