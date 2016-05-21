@@ -102,7 +102,7 @@ Represents a Discord message.
 
 
 #### `Permissions(parent)`
-A management class for permissions. parent should always be an `Overwrite` or a `Role` object.
+A management class for permissions. `parent` should always be an `Overwrite` or a `Role` object.
 
 ###### Methods
 - `has(name)` returns a bool representing whether input permission is added.
@@ -113,5 +113,5 @@ A management class for permissions. parent should always be an `Overwrite` or a 
 Represents a Discord guild/channel invite.
 
 ###### Methods
-- `acept()` accepts the invite.
+- `accept()` accepts the invite. Refer to client's `acceptInvite` method for direct acceptance.
 - `delete()` deletes the invite.
