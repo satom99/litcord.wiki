@@ -101,6 +101,7 @@ Represents a Discord message.
 - `mentions` an array containing mentioned users as `User` structures.
 - `channel` a `Channel` structure representing message's origin channel.
 - `cleanContent` a string with all mentions fixed, i.e. if an user is mentioned their name is shown instead.
+- `client_mentioned` a bool representing whether logged in client got mentioned.
 
 
 #### `Permissions(parent)`
