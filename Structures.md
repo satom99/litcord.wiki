@@ -73,10 +73,10 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 - `getInvites()` equivalent to server's but channel-level.
 - `createInvite([{...}])` optionally accepts an object with any [valid parameter](https://discordapp.com/developers/docs/resources/channel#create-channel-invite) set, returns an `Invite` structure.
 - `modify({...})` requires an object containing attributes to change.
-- `name` a string representing a new name to set `or setName(name)`.
-- `name` a string representing a new name to set `or setName(name)`.
-- `name` a string representing a new name to set `or setName(name)`.
-- `name` a string representing a new name to set `or setName(name)`.
+- `name` a string `or setName(name)`.
+- `topic` a string `or setTopic(topic)`.
+- `bitrate` an int `or setBitrate(bitrate)`.
+- `setSlots` an int `or setSlots(slots)`.
 
 ###### Attributes
 - `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
