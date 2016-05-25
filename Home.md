@@ -1,6 +1,6 @@
 ## litcord's wiki
 
-Welcome to litcord's wiki, here you will find documentation on how you can use the library. Please note _this is an early version and thus is not functional nor meant for distribution yet plus anything you see may be subject to change_.
+Welcome to litcord's wiki, here you will find documentation on how you can use the library. Joining library's Discord API server's channel is advised for further support.
 
 ***
 #### Installation
