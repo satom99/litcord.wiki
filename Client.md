@@ -7,7 +7,7 @@ Requires an object containing either a `token` or both an `email` and a `passwor
 
 #### `setStats({...})`
 Requires an object containing any of the following attributes.
-- `name` a string representing client's display name `or setName(name)`.
+- `username` a string representing client's display name `or setName(name)`.
 - `avatar` a base64 string `or setAvatar(avatar)`.
 - `game` a string representing currently playing game `or setGame(game)`.
 
