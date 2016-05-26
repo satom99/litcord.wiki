@@ -74,6 +74,7 @@ Represents a guild member.
 Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 
 ###### Methods
+- `sendFile(data[, ...])` calls `sendMessage` with options attribute `file` set to data, which should be raw content.
 - `sendMessage(content[, options])` sends a message and returns a `Message` structure.
 - `getInvites()` equivalent to server's but channel-level.
 - `createInvite([{...}])` optionally accepts an object with any [valid parameter](https://discordapp.com/developers/docs/resources/channel#create-channel-invite) set, returns an `Invite` structure.
