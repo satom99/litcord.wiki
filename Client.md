@@ -10,6 +10,7 @@ Requires an object containing any of the following attributes.
 - `username` a string representing client's display name `or setName(name)`.
 - `avatar` a base64 string `or setAvatar(avatar)`.
 - `game` a string representing currently playing game `or setGame(game)`.
+- `setIdle(idle)` a bool indicating whether client is idle or not.
 
 #### `createServer(name, region[, icon])`
 Creates a Guild and returns a `Server` structure representing newly created guild.
