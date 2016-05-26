@@ -60,6 +60,11 @@ Represents a guild member.
 ###### Methods
 - `kick()` kicks the member.
 - `ban(days)` bans the member, days represents _the number of days to delete messages for_. Refer to server's `unbanUser` method for removing bans.
+- `edit({...})` requires an object containing [attributes](https://discordapp.com/developers/docs/resources/guild#modify-guild-member) to change.
+- `nick` a string representing member's nickname to set `or setNickName(nick)`.
+- `mute` a bool representing whether member is muted `or setMuted(mute)`.
+- `deaf` a bool representing whether member is deafened `or setDeaf(deaf)`.
+- `channel_id` a voice channel's id to move the user to, `or move(channel)` with either an id or a `Channel` structure.
 
 ###### Attributes
 - `user` an `User` object representing member's data.
