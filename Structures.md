@@ -4,8 +4,8 @@ Note all structures include their original Discord object's attributes if not ov
 A base class for structures.
 
 ###### Methods
-- `update(data)` loops over `data` and sets all keys and their respective values to `self`. Triggers `onUpdate`.
-- `onUpdate()` used by children to know when their data is updated.
+- `update(data)` loops over `data` and sets all keys and their respective values to `self`. Triggers `__onUpdate`.
+- `__onUpdate()` used by children to know when their data is updated.
 
 #### `User(client)`
 Represents a Discord user.
