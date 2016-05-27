@@ -30,6 +30,7 @@ Accepts a guild invite.
 ### Attributes
 #### `settings`
 An object containing client's settings.
+- `force_fetch` whether all guild members should be fetched, ignores `large_threshold`.
 - `auto_reconnect` whether socket should automatically reconnect on connection lost, defaults to true.
 - `large_threshold` [ref](https://discordapp.com/developers/docs/topics/gateway#gateway-identify), defaults to 250.
 
