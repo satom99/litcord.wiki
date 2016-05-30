@@ -120,7 +120,7 @@ A management class for permissions. `parent` should always be an `Overwrite` or 
 
 ###### Methods
 - `has(name)` returns a bool representing whether input permission is added.
-- `add(name)` adds a permission from [valid permissions](https://github.com/satom99/litcord/blob/master/litcord/constants/permissions.lua).
+- `add(name)` adds a permission from [valid permissions](https://github.com/satom99/litcord/blob/master/litcord/constants/permissions.lua), i.e. `create_instant_invite`.
 - `remove(name)` removes a permission from valid permissions.
 
 #### `Invite(parent)`
