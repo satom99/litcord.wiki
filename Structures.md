@@ -21,16 +21,16 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 - `getBans()` returns a `Cache` object containing banned users as `User` structures.
 - `createRole({...})` creates a new guild role and returns a `Role` structure, calls role's `edit` method with given object.
 - `createChannel({...})` requires an object containing [these](https://discordapp.com/developers/docs/resources/guild#create-guild-channel) parametters.
-- `createTextChannel(name)` creates a text channel.
-- `createVoiceChannel(name[, bitrate])` creates a voice channel. `bitrate` defaults to 96000.
+	- `createTextChannel(name)` creates a text channel.
+	- `createVoiceChannel(name[, bitrate])` creates a voice channel. `bitrate` defaults to 96000.
 - `modify({...})` requires an object with any [parameter](https://discordapp.com/developers/docs/resources/guild#modify-guild) to modify.
-- `setOwner(owner)` alias of `modify`, requires either an user ID or an `User` structure.
-- `setName(name)` alias of `modify`, sets guild's name to `name`.
-- `setRegion(region)` alias of `modify`, sets guild's voice region to `region`.
-- `setIcon(icon)` alias of `modify`, sets guild's icon to `icon`.
-- `setSplash(splash)` alias of `modify`, sets guild's splash to `splash`.
-- `setAFKchannel(channel)` alias of `modify`, requires either a channel ID or a `Channel` structure.
-- `setAFKtimeout(timeout)` alias of `modify`, requires an int in miliseconds.
+	- `owner` either an int representing an user ID or an `User` structure `or setOwner(owner)`.
+	- `name` a string representing new guild's name `or setName(name)`.
+	- `region` a string representing new guild's region `or setRegion(region)`.
+	- `icon` a string representing new guild's icon `or setIcon(icon)`.
+	- `splash` a string representing new guild's splash `or setSplash(splash)`.
+	- `setAFKchannel(channel)` requires either a channel ID or a `Channel` structure.
+	- `setAFKtimeout(timeout)` requires an int in miliseconds.
 
 ###### Attributes
 - `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
@@ -46,10 +46,10 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 Represents a guild role.
 ###### Methods
 - `edit({...})` requires an object containing attributes to change.
-- `name` a string representing desired new name `or setName(name)`.
-- `position` an int representing desired new display position `or setPosition(position)`.
-- `color` an int representing desired rgb color `or setColor(color)`.
-- `hoist` a bool representing whether _should this role be displayed separately in the sidebar_ `or setHoist(hoist)`.
+	- `name` a string representing desired new name `or setName(name)`.
+	- `position` an int representing desired new display position `or setPosition(position)`.
+	- `color` an int representing desired rgb color `or setColor(color)`.
+	- `hoist` a bool representing whether _should this role be displayed separately in the sidebar_ `or setHoist(hoist)`.
 
 ###### Attributes
 - `permissions` a `Permissions` object.
@@ -61,10 +61,10 @@ Represents a guild member.
 - `kick()` kicks the member.
 - `ban(days)` bans the member, days represents _the number of days to delete messages for_. Refer to server's `unbanUser` method for removing bans.
 - `edit({...})` requires an object containing [attributes](https://discordapp.com/developers/docs/resources/guild#modify-guild-member) to change.
-- `nick` a string representing member's nickname to set `or setNickName(nick)`.
-- `mute` a bool representing whether member is muted `or setMuted(mute)`.
-- `deaf` a bool representing whether member is deafened `or setDeaf(deaf)`.
-- `channel_id` a voice channel's id to move the user to, `or move(channel)` with either an id or a `Channel` structure.
+	- `nick` a string representing member's nickname to set `or setNickName(nick)`.
+	- `mute` a bool representing whether member is muted `or setMuted(mute)`.
+	- `deaf` a bool representing whether member is deafened `or setDeaf(deaf)`.
+	- `move(channel)` with either an id or a `Channel` structure, representing a voice channel to move the user to.
 
 ###### Attributes
 - `user` an `User` object representing member's data.
@@ -79,10 +79,10 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 - `getInvites()` equivalent to server's but channel-level.
 - `createInvite([{...}])` optionally accepts an object with any [valid parameter](https://discordapp.com/developers/docs/resources/channel#create-channel-invite) set, returns an `Invite` structure.
 - `modify({...})` requires an object containing attributes to change.
-- `name` a string `or setName(name)`.
-- `topic` a string `or setTopic(topic)`.
-- `bitrate` an int `or setBitrate(bitrate)`.
-- `setSlots` an int `or setSlots(slots)`.
+	- `name` a string `or setName(name)`.
+	- `topic` a string `or setTopic(topic)`.
+	- `bitrate` an int `or setBitrate(bitrate)`.
+	- `setSlots` an int `or setSlots(slots)`.
 
 ###### Attributes
 - `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
