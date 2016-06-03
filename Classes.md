@@ -2,7 +2,7 @@
 Creates a new class object, `parent` is optional and represents a parent class.
 
 #### `EventsBased()`
-An event-emitter base class. Refer to [this](https://github.com/satom99/litcord/wiki/Events) for valid `Client` events.
+An event-emitter base class. Used by `Socket` and `Client`.
 
 ###### Methods
 Both `on` and `once` also accept an array containing event names instead of a single event.
