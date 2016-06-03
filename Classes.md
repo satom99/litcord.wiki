@@ -45,6 +45,7 @@ A websocket management class. `parent` should always be a `Client` object.
 
 ###### Methods
 - `send(opcode, data)` formats and sends a [Discord payload](https://discordapp.com/developers/docs/topics/gateway#gateway-op-codespayloads).
+- `disconnect()` closes socket's connection.
 - `connect()` retrieves gateway's endpoint, connects and identifies to Discord and calls `__listen`
 - `__listen()` begins a while loop and listens for incoming websocket data.
 - `__reconnect()` used as an alias for `connect` on disconnection.
