@@ -50,9 +50,11 @@ A websocket management class. `parent` should always be a `Client` object.
 - `__reconnect()` used as an alias for `connect` on disconnection.
 
 ###### Attributes
-- `client` parent `Client` object.
 - `status` indicating whether socket is `IDLE(3)`, `CONNECTED(0)`, `CONNECTING(1)` or `RECONNECTING(2)`.
-- `gateway` a string representing socket's endpoint.
-- `timer` a [timer](https://luvit.io/api/timer.html) interval used for Discord's heartbeat.
+- `__client` parent `Client` object.
+- `__sessionID` a string representing current session id.
+- `__sequence` an int representing last sequence number received.
+- `__gateway` a string representing socket's endpoint.
+- `__timer` a [timer](https://luvit.io/api/timer.html) interval used for Discord's heartbeat.
 - `__read` websocket's function, used for reading from stream.
 - `__write` websocket's function, used for writing to stream.
