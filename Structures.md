@@ -124,8 +124,12 @@ A management class for permissions. `parent` should always be an `Overwrite` or 
 - `remove(name)` removes a permission from valid permissions.
 
 #### `Invite(parent)`
-Represents a Discord guild/channel invite.
+Represents a Discord channel invite.
 
 ###### Methods
 - `accept()` accepts the invite. Refer to client's `acceptInvite` method for direct acceptance.
 - `delete()` deletes the invite.
+
+###### Attributes
+- `server` a `Server` structure representing the guild this invite is for.
+- `channel` a `Channel` structure representing the channel this invite is for.
