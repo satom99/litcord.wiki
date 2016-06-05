@@ -33,7 +33,7 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 	- `setAFKtimeout(timeout)` requires an int in miliseconds.
 
 ###### Attributes
-- `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
+- `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves all invites in case these are not cached.
 - `bans` a `Cache` object containing banned users as `User` structures. Usage of `getBans` is advised as it retrieves bans in case these are not cached.
 - `roles` a `Cache` object containing `Role` structures.
 - `members` a `Cache` object containing `User` structures.
@@ -85,7 +85,7 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 	- `setSlots` an int `or setSlots(slots)`.
 
 ###### Attributes
-- `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves invites in case these are not cached.
+- `invites` a `Cache` object containing invites as `Invite` structures. Usage of `getInvites` is advised as it retrieves all invites in case these are not cached.
 - `history` a `Cache` object of sent messages as `Message` structures.
 - `isVoice` a bool set to true in case it is a voice channel.
 - `permission_overwrites` a `Cache` object containing `Overwrite` objects.
