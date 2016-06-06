@@ -65,7 +65,7 @@ Represents a guild member.
 	- `mute` a bool representing whether member is muted `or setMuted(mute)`.
 	- `deaf` a bool representing whether member is deafened `or setDeaf(deaf)`.
 	- `move(channel)` with either an id or a `Channel` structure, representing a voice channel to move the user to.
-	- `roles` an array of roles this member is assigned to `or addRole(role)` `and revokeRole(role)`.
+	- `roles` an array of roles this member is assigned to `or addRole/revokeRole(role)`.
 
 ###### Attributes
 - `user` an `User` object representing member's data.
