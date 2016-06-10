@@ -41,6 +41,7 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 - `owner` an `User` structure representing guild's owner.
 - `afk_channel` a `Channel` structure representing guild's AFK channel, if set.
 - `embed_channel` a `Channel` structure representing guild's embed channel, if set.
+- `__voiceConnection` a `voiceConnection` structure, only present if ever joined a voice channel on this guild.
 
 ##### `Role(server)`
 Represents a guild role.
