@@ -11,6 +11,7 @@ A base class for structures.
 Represents a Discord user.
 ###### Methods
 - `sendMessage(...)` creates a DM channel if not present and calls its `Channel` structure `sendMessage` method.
+
 ###### Attributes
 - `channel` a `Channel` structure representing a [DM](https://discordapp.com/developers/docs/resources/channel#dm-channel-object) channel with the user, if cached.
 
