@@ -1,4 +1,4 @@
-Note all structures include their original Discord object's attributes if not overwritten.
+Note all structures include their original Discord object's attributes if not overwritten. Most methods' descriptions may not include all valid attributes - and thus only those with a custom method.
 
 #### `base(parent)`
 A base class for structures.
