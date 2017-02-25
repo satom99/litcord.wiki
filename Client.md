@@ -1,16 +1,16 @@
 ### Methods
-#### `login({...})`
-Requires an object containing either a `token` or both an `email` and a `password`.
-- `token` a string representing an Oauth token.
-- `email` a string representing an account's email.
-- `password` a string representing an account's password.
+### `run()`
+Starts an infinite loop that processes all created clients.
 
-#### `setStats({...})`
+#### `edit({...})`
 Requires an object containing any of the following attributes.
-- `username` a string representing client's display name `or setName(name)`.
+- `username` a string to be set as client's display name `or setName(name)`.
 - `avatar` a base64 string `or setAvatar(avatar)`.
-- `game` a string representing currently playing game `or setGame(game)`.
-- `setIdle(idle)` a bool indicating whether client is idle or not.
+
+#### `setStatus({...})`
+Requires an object containing any of the following attributes.
+- `game` an object containing a `name` attribute `or setGame(name)`
+- `idle` a boolean indicating whether the client is to be shown as away `or setIdle(bool)`
 
 #### `createServer(name, region[, icon])`
 Creates a Guild and returns a `Server` structure representing newly created guild.
@@ -18,7 +18,7 @@ Creates a Guild and returns a `Server` structure representing newly created guil
 - `region` a string representing desired voice region, usually obtained with `getRegions`.
 - `icon` a base64 string representing new guild's icon.
 
-#### `getRegions(callback)`
+#### `getRegions()`
 Returns an array containing valid guild voice [regions](https://discordapp.com/developers/docs/resources/voice#voice-region).
 
 #### `acceptInvite(code)`
@@ -30,26 +30,22 @@ Accepts a guild invite.
 ### Attributes
 #### `settings`
 An object containing client's settings.
-- `force_fetch` whether all guild members should be fetched, ignores `large_threshold`.
-- `auto_reconnect` whether socket should automatically reconnect on connection lost, defaults to true.
-- `large_threshold` [ref](https://discordapp.com/developers/docs/topics/gateway#gateway-identify), defaults to 250.
 - `shard` a guild [sharding](https://discordapp.com/developers/docs/topics/gateway#sharding) array.
 
-#### `rest`
-A `rest` object.
-
-#### `socket`
-A `Socket` object.
-
 #### `user`
-An `User` structure representing logged in client user's object.
+An `User` structure representing logged in client's user object.
 
 #### `users`
 A `Cache` object containing loaded users stored as `User` structures.
 
 #### `servers`
-A `Cache` object containing servers the client is in stored as `Server` structures.
+A `Cache` object containing guilds the client is in stored as `Server` structures.
 
-#### `__channels`
-A `Cache` object used as a map for stored `Channel` structures.
+#### `channels`
+A `Cache` object containing channels stored as `Channel` structures.
 
+#### `rest`
+A `Rest` object.
+
+#### `socket`
+A `Socket` object.
