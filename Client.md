@@ -1,5 +1,5 @@
 ### Methods
-### `run()`
+#### `run()`
 Starts an infinite loop that processes all created clients.
 
 #### `edit({...})`
