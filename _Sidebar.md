@@ -7,4 +7,3 @@
 
 #### Links
 - [Discord](//discord.gg)
-- [Luvit](//luvit.io) ([repo](//github.com/luvit/luvit))
