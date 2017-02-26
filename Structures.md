@@ -21,7 +21,7 @@ Represents a Discord user.
 
 
 #### `Server(client)`
-Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/wiki/Client#createservername-region-icon) for creation.
+Represents a Discord guild.
 ###### Methods
 - `edit({...})` requires an object with any [parameter](https://discordapp.com/developers/docs/resources/guild#modify-guild) to modify.
 	- `owner` either an int representing an user ID or an `User` structure `or setOwner(owner)`.
@@ -31,7 +31,7 @@ Represents a Discord guild. Refer to [this](https://github.com/satom99/litcord/w
 	- `splash` a string representing new guild's splash `or setSplash(splash)`.
 	- `setAFKchannel(channel)` requires either a channel ID or a `Channel` structure.
 	- `setAFKtimeout(timeout)` requires an int in miliseconds.
-- `delete()` permanently deletes this guild from Discord. Note this is not reversible.
+- `delete()` permanently deletes the guild from Discord. Note this is not reversible.
 - `unban(user)` requires either an user ID or an `User` structure.
 - `getBans()` requests and returns a `Cache` object containing all banned users as `User` structures.
 - `getInvites()` requests and returns a `Cache` object containing all invites as `Invite` structures.
@@ -57,7 +57,8 @@ Represents a guild role.
 	- `name` a string representing desired new name `or setName(name)`.
 	- `position` an int representing desired new display position `or setPosition(position)`.
 	- `color` an int representing desired rgb color `or setColor(color)`.
-	- `hoist` a bool representing whether _should this role be displayed separately in the sidebar_ `or setHoist(hoist)`.
+	- `hoist` a bool representing whether _should the role be displayed separately in the sidebar_ `or setHoist(hoist)`.
+- `delete()` deletes the role.
 
 ###### Attributes
 - `permissions` a `Bitwise` object.
@@ -67,18 +68,18 @@ Represents a guild member.
 ###### Methods
 - `edit({...})` requires an object containing [attributes](https://discordapp.com/developers/docs/resources/guild#modify-guild-member) to change.
 	- `nick` a string representing member's nickname to set `or setNickName(nick)`.
-	- `mute` a bool representing whether member is muted `or setMuted(mute)`.
-	- `deaf` a bool representing whether member is deafened `or setDeaf(deaf)`.
-	- `move(channel)` with either an id or a `Channel` structure, representing a voice channel to move the user to.
-	- `roles` an array of roles this member is assigned to.
+	- `mute` a bool representing whether the member is muted `or setMuted(mute)`.
+	- `deaf` a bool representing whether the member is deafened `or setDeaf(deaf)`.
+	- `move(channel)` with either an id or a `Channel` structure, representing a voice channel to move the member to.
+	- `roles` an array of roles the member is assigned to.
 - `kick()` kicks the member.
 - `ban(days)` bans the member, `days` represents _the number of days to delete messages for_.
-- `setRole(role)` assigns this member a `Role`.
-- `revokeRole(role)` removes this member from a `Role`.
-- `hasPermission(bit)` returns whether this member has given permission `bit`.
+- `setRole(role)` assigns the member a `Role`.
+- `revokeRole(role)` removes the member from a `Role`.
+- `hasPermission(bit)` returns whether the member has given permission `bit`.
 
 ###### Attributes
-- `user` an `User` object representing this member.
+- `user` an `User` object representing the member.
 - `roles` an array containing `Role` structures.
 
 #### `Channel(parent)`
@@ -91,9 +92,12 @@ Represents a Discord channel/DM. `parent` can be an `User` or a `Server`.
 	- `bitrate` an int `or setBitrate(bitrate)`.
 	- `position` an int `or setPosition(position)`.
 	- `setSlots` an int `or setSlots(slots)`.
+- `getHistory(limit[, config])` fetches and returns all messages based on given values and configuration.
 - `sendMessage(thing)` returns a `Message` structure, `thing` may be a string or an object with attributes.
+- `bulkDelete(array)` bulk-deletes all messages, as structures or IDs, in a given array.
 - `getInvites()` equivalent to server's but channel-level.
 - `createInvite([{...}])` returns an `Invite` structure, optionally accepts an object with any [valid parameter](https://discordapp.com/developers/docs/resources/channel#create-channel-invite) set.
+- `delete()` permanently deletes the channel.
 
 ###### Attributes
 - `invites` a `Cache` object containing invites as `Invite` structures.
@@ -121,8 +125,11 @@ Represents a Discord message.
 Represents a reaction to a message. Inherits from `Emoji`.
 
 ###### Methods
-- `clear()` clears this reaction.
-- `remove(user)` removes a reaction from a given `user` or local's if not set.
+- `clear()` clears a reaction.
+- `remove([user])` removes a reaction from a given `user` or local's if not set.
+
+###### Attributes
+- `users` a `Cache` object of `User` structures.
 
 ##### `Emoji()`
 Represents an emoji.
@@ -138,8 +145,8 @@ Represents a Discord channel permission overwrite.
 - `delete()` deletes the overwrite.
 
 ###### Attributes
-- `deny` a `Bitwise` object.
-- `allow` a `Bitwise` object.
+- `deny` a `Bitwise` object of denied permissions.
+- `allow` a `Bitwise` object of allowed permissions.
 
 ##### `Invite(channel)`
 Represents a Discord channel invite.
@@ -149,7 +156,7 @@ Represents a Discord channel invite.
 - `delete()` deletes the invite.
 
 ###### Attributes
-- `url` a string repesenting a direct link for this invite.
+- `url` a string repesenting a direct link for the invite.
 
 
 #### `Bitwise(parent)`
