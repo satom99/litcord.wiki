@@ -1,4 +1,4 @@
-Welcome to the wiki, here you will find documentation on how you can use the library. Joining library's Discord API server's channel is advised for further support.
+Welcome to the wiki, here you will find documentation on how you can use the library. [Joining](https://discord.gg/0SBTUU1wZTYEf3Hy) its Discord API server's channel is encouraged for further support.
 
 ***
 #### Installation
