@@ -22,10 +22,10 @@ Fired upon message update, provides a `Message` structure.
 Fired upon message deletion, provides a raw payload object.
 
 #### `messageReactionAdd`
-Fired upon reaction addition, provides a `Reaction` structure.
+Fired upon reaction addition, provides a `Reaction` and an `User` structure.
 
 #### `messageReactionRemove`
-Fired upon reaction deletion, provides a `Reaction` structure or, if cleared, a raw payload object.
+Fired upon reaction deletion, provides a `Reaction` or a raw payload object and an `User` or an user ID.
 
 #### `guildCreate`
 Fired upon guild creation, provides a `Server` structure.
