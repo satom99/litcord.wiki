@@ -46,7 +46,7 @@ Represents a Discord guild.
 - `members` a `Cache` object containing `Member` structures.
 - `channels` a `Cache` object containing `Channel` structures.
 - `invites` a `Cache` object containing `Invite` structures.
-- `owner` a `Member` structure representing guild's owner.
+- `owner` an `User` structure representing guild's owner.
 - `afk_channel` a `Channel` structure representing guild's AFK channel, if set.
 - `embed_channel` a `Channel` structure representing guild's embed channel, if set.
 
